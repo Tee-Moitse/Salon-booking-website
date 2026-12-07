@@ -1,4 +1,4 @@
-:root{
+/* :root{
     --black: #0d0d0d;
     --charcoal: #171717;
     --dark-grey: #222222;
@@ -9,6 +9,20 @@
 
     --heading-font: "Oswald", sans-serif;
     --body-font: "DM Sans", sans-serif;
+} */
+
+:root {
+  --main-color: #F2C6C2;
+  --background: #FFF8F2;
+  --luxury-accent:#C89B7B;
+  --primary-color: #C9B8E6;
+  --secondary-color: #4B2C5E;
+  --text-color: #2F2F2F; 
+  --muted-ui: #D8CFC4;
+} 
+
+body {
+    background-color:#eedab9;
 }
 
 
@@ -24,12 +38,12 @@ html{
 }
 
 
-body{
+/* body{
     background: var(--black);
     color: var(--cream);
     font-family: var(--body-font);
     line-height: 1.6;
-}
+} */
 
 
 a{
