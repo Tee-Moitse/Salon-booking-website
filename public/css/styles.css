@@ -44,6 +44,117 @@ img {
 }
 
 
+/* HEADER */
+
+.header {
+    position: absolute;
+    width: 100%;
+    top: 0;
+    left: 0;
+    z-index: 100;
+}
+
+
+.navbar {
+    max-width: 1400px;
+    margin: auto;
+    padding: 25px 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+
+.logo-mark {
+    width: 44px;
+    height: 44px;
+    border: 1px solid var(--gold);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-family: var(--heading-font);
+    font-size: 18px;
+    color: var(--gold);
+}
+
+
+.logo-text {
+    display: flex;
+    flex-direction: column;
+
+    font-family: var(--heading-font);
+    font-size: 21px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+
+.logo-text small {
+    font-family: var(--body-font);
+    font-size: 8px;
+    letter-spacing: 2px;
+    color: var(--gold);
+}
+
+
+.nav-links {
+    display: flex;
+    gap: 35px;
+}
+
+
+.nav-links a {
+    color: var(--grey);
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: var(--cream);
+}
+
+
+.nav-book-btn {
+    border: 1px solid var(--gold);
+    padding: 12px 22px;
+
+    font-size: 13px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+
+    transition: 0.3s;
+}
+
+
+.nav-book-btn:hover {
+    background: var(--gold);
+    color: var(--black);
+}
+
+
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    color: var(--cream);
+    font-size: 25px;
+    cursor: pointer;
+}
+
+
+
+
 
 
 /* Will use the route as an update */
