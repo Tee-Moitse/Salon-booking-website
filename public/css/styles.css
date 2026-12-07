@@ -12,22 +12,22 @@
 
 
 
-body {
+/* body {
     background-color:#eedab9;
 }
 
 
 /* NAVBAR AND HEADER */
-
+/* 
 .navbar{
   display: flex;
   align-items: center;
   justify-content: center;
   /* justify-content: flex-end; */
-  max-width: 1400px;
+  /* max-width: 1400px;
   margin: auto;
   padding: 25px 5%;
-  /* font-size: large; */
+
 
 }
 
@@ -51,11 +51,11 @@ body {
 .nav-links a:hover,
 .nav-links a.active {
     color: var(--cream);
-}
+} */
 
 
 
-/* INTRO AND HEADING */
+/* INTRO AND HEADING
 
 .heading {
     display: flex;
@@ -71,14 +71,14 @@ body {
   color: #033f05;
   margin-bottom: 0%;
   text-shadow: 1px 1px 3px #033f05;
-}
+} */
 
 
-.slogan {
+/* .slogan {
     font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
-    font-size: 20px;
-    /* color: #55a709; */
-    color: #c9a262;
+    font-size: 20px; */
+   
+    /* color: #c9a262;
 
 }
 
@@ -104,11 +104,11 @@ body {
     align-items: center;
     color: #503726;
     cursor: pointer;
-}
+} */
 
 
 /* SERVICES */
-
+/* 
 .service-intro h1{
   text-align: center;
   color: #033f05;
@@ -148,7 +148,7 @@ body {
     padding-left: 45px;
     padding-top: 15px;
     /* padding-bottom: 80px; */
-}
+/* }
 
 .card-image {
     width: 100%;
@@ -157,7 +157,7 @@ body {
     display: block;
     border-top-left-radius: 5px;
     border-top-right-radius: 5px;
-    /* padding-bottom: 30px; */
+
 }
 
 
@@ -194,7 +194,7 @@ body {
     border-radius: 30px;
     background: #dbc39c;
     padding-bottom: 85px;
-    /* margin-bottom: 85px; */
+
 }
 
 
@@ -205,14 +205,14 @@ body {
     border-radius: 30px;
     background: #dbc39c
 
-}
+} */
 
 /* BOOKING SECTION */
 
-.form-container {
+/* .form-container { */
     /* display: flex; */
     /* text-align: center; */
-    padding-left: 20px;
+    /* padding-left: 20px;
     flex-direction: column;
     justify-content: center;
 }
@@ -226,13 +226,13 @@ body {
   display: flex;
   justify-content: center;
   
-}
+} */
 
 
 
 /* The actual form */
 
-.container {
+/* .container {
     width: 80%;
     max-width: 600px;
     margin: auto;
@@ -300,7 +300,7 @@ select {
 
 /* Pay button */
 
-#pay-btn {
+/* #pay-btn {
   position: relative;
   padding: 12px 24px;
   margin-bottom: 20px;
@@ -342,10 +342,10 @@ select {
 #default-icon {
   opacity: 1;
   visibility: visible;
-}
+} */
 
 /* Hover animations */
-#pay-btn:hover .icon {
+/* #pay-btn:hover .icon {
   animation: none;
 }
 
@@ -375,7 +375,7 @@ select {
 }
 
 /* Active state - show only checkmark */
-#pay-btn:active .icon {
+/* #pay-btn:active .icon {
   animation: none;
   opacity: 0;
   visibility: hidden;
@@ -384,8 +384,8 @@ select {
 
 #pay-btn:active .check-icon {
   animation: checkmarkAppear 0.6s ease forwards;
-  visibility: visible;
-}
+  visibility: visible; */
+/* }
 
 #btn-text {
   font-weight: 600;
@@ -436,20 +436,19 @@ select {
     opacity: 1;
     transform: scale(1) rotate(0deg);
   }
-}
+}  */
 
 
 
 /* REVIEWS */
 
-.reviews {
+/* .reviews {
     margin-top: 40px;
 }
 
 .review-heading {
-    padding-top: 45px;
-    /* margin-left: 35%; */
-}
+    padding-top: 45px; */
+/* }
 
 .review-heading h1 {
   text-align: center;
@@ -522,7 +521,7 @@ select {
 .rating > input:checked ~ label:hover ~ label,
 .rating > label:hover ~ input:checked ~ label {
   color: #e58e09;
-}
+} */
 
 /* 
 .rating:not(:checked) > label:hover,
@@ -530,16 +529,16 @@ select {
   color: #ff9e0b;
 } */
 
-.rating > input:checked ~ label {
+/* .rating > input:checked ~ label {
   color: #ffa723;
-}
+} */
 
 
 
 /* Footer and Socials section */
 
 
-.footer {
+/* .footer {
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -604,28 +603,28 @@ select {
     font-size: 25px;
     line-height: 60px;
 
-}
+} */
 
 
-/* Whatsapp */
+/* Whatsapp 
 .wrapper .button:nth-child(1):hover .icon {
     background-color: #0edd5a;
-}
+}*/
 
-/* Instagram */
+/* Instagram
 .wrapper .button:nth-child(2):hover .icon {
     background-color: #C13584;
-}
+}*/
 
 
 /* TikTok */
-.wrapper .button:nth-child(3):hover .icon {
+/* .wrapper .button:nth-child(3):hover .icon {
     background-color: #ebedf3;
-}
+} */
 
 
 /* Email */
-.wrapper .button:nth-child(4):hover .icon {
+/* .wrapper .button:nth-child(4):hover .icon {
     background-color: #d73218;
 }
 
@@ -658,4 +657,4 @@ footer p {
     font-size: 14px;
     color: #555;
     text-align: center;
-}
+} */
