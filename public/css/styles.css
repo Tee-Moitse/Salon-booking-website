@@ -44,9 +44,7 @@ button {
 }
 
 
-/* =================================
-   HEADER & NAVIGATION
-================================= */
+/* HEADER & NAVIGATION */
 
 .site-header {
     width: 100%;
@@ -229,9 +227,9 @@ button {
 }
 
 
-/* =================================
+/* 
    HERO IMAGE
-================================= */
+*/
 
 .hero-image {
     height: 620px;
@@ -276,9 +274,8 @@ button {
 }
 
 
-/* =================================
-   RESPONSIVE DESIGN
-================================= */
+/*
+   RESPONSIVE DESIGN*/
 
 @media (max-width: 1000px) {
 
@@ -379,6 +376,122 @@ button {
     .hero-image {
         height: 380px;
         min-height: 0;
+    }
+}
+
+
+
+/* 
+   SALON INTRO SECTION */
+
+.salon-intro {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 80px;
+    padding: 100px 8%;
+    background-color: #F8F3EB;
+}
+
+.salon-intro-image {
+    position: relative;
+}
+
+.salon-intro-image img {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+    border-radius: 4px;
+    display: block;
+}
+
+.salon-intro-content {
+    max-width: 550px;
+}
+
+.section-label {
+    display: block;
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: #98734E;
+    margin-bottom: 20px;
+}
+
+.salon-intro-content h2 {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: clamp(38px, 4vw, 64px);
+    font-weight: 500;
+    line-height: 1.1;
+    color: #244333;
+    margin-bottom: 25px;
+}
+
+.salon-intro-content h2 span {
+    display: block;
+    color: #A78660;
+    font-style: italic;
+}
+
+.decorative-line {
+    width: 90px;
+    height: 1px;
+    background-color: #B58E69;
+    margin-bottom: 25px;
+}
+
+.salon-intro-content p {
+    font-size: 15px;
+    line-height: 1.9;
+    color: #806B56;
+    margin-bottom: 20px;
+}
+
+.intro-button {
+    display: inline-block;
+    padding: 16px 28px;
+    margin-top: 15px;
+    background-color: #244333;
+    color: #F3EBDD;
+    text-decoration: none;
+    font-size: 14px;
+    border-radius: 4px;
+    transition: 0.3s ease;
+}
+
+.intro-button:hover {
+    background-color: #365644;
+    transform: translateY(-3px);
+}
+
+/* Mobile responsiveness */
+
+@media (max-width: 900px) {
+
+    .salon-intro {
+        grid-template-columns: 1fr;
+        gap: 40px;
+        padding: 70px 6%;
+    }
+
+    .salon-intro-image img {
+        height: 380px;
+    }
+
+    .salon-intro-content {
+        max-width: 100%;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .salon-intro-image img {
+        height: 300px;
+    }
+
+    .salon-intro-content h2 {
+        font-size: 40px;
     }
 }
 
